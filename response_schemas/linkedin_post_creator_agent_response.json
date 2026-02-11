@@ -1,0 +1,48 @@
+{
+  "agent_name": "LinkedIn Post Creator Agent",
+  "agent_id": "698cbfb353be4f08a4121620",
+  "agent_purpose": "Generates engaging LinkedIn post copy and creates complementary AI-generated images",
+  "description": "Image output agent that generates LinkedIn post copy with complementary AI images",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "data": "string",
+      "details": "string"
+    },
+    "message": "string",
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates engaging LinkedIn post copy and creates complementary AI-generated images response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for LinkedIn Post Creator Agent",
+    "metadata": {
+      "agent_name": "LinkedIn Post Creator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates engaging LinkedIn post copy and creates complementary AI-generated images response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for LinkedIn Post Creator Agent",
+    "metadata": {
+      "agent_name": "LinkedIn Post Creator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "is_actual_tested": false,
+  "template_generated": true,
+  "test_timestamp": "2026-02-11T17:59:27.309377",
+  "test_message_used": "Create a thought leadership post about building high-performing remote teams",
+  "test_error": "Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "test_passed": false
+}

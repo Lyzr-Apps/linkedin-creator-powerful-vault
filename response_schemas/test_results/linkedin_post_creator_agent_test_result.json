@@ -1,0 +1,26 @@
+{
+  "agent_name": "LinkedIn Post Creator Agent",
+  "agent_id": "698cbfb353be4f08a4121620",
+  "test_message": "Generate a professional LinkedIn post about AI transforming workplace productivity",
+  "expected_purpose": "Generates engaging LinkedIn post copy and creates complementary AI-generated images",
+  "timestamp": "2026-02-11T17:59:27.308559",
+  "is_valid_json": true,
+  "template_generated": true,
+  "validation_errors": [
+    "Template generated after test failure: Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "data": "Sample Generates engaging LinkedIn post copy and creates complementary AI-generated images response",
+      "details": "Template - actual test failed"
+    },
+    "message": "Template response for LinkedIn Post Creator Agent",
+    "metadata": {
+      "agent_name": "LinkedIn Post Creator Agent",
+      "timestamp": "2024-01-01T00:00:00"
+    }
+  },
+  "raw_response": "{\"status\": \"success\", \"result\": {\"data\": \"Sample Generates engaging LinkedIn post copy and creates complementary AI-generated images response\", \"details\": \"Template - actual test failed\"}, \"message\": \"Template response for LinkedIn Post Creator Agent\", \"metadata\": {\"agent_name\": \"LinkedIn Post Creator Agent\", \"timestamp\": \"2024-01-01T00:00:00\"}}",
+  "test_error": "Attempt 2: Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

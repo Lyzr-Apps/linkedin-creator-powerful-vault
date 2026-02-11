@@ -1,0 +1,83 @@
+{
+  "agent_name": "LinkedIn Post Creator Agent",
+  "agent_id": "698cbfb353be4f08a4121620",
+  "agent_purpose": "Generates engaging LinkedIn post copy and creates complementary AI-generated images",
+  "description": "Image output agent that generates LinkedIn post copy with complementary AI images",
+  "test_message_1": "Generate a professional LinkedIn post about AI transforming workplace productivity",
+  "test_message_2": "Create a thought leadership post about building high-performing remote teams",
+  "test_timestamp": "2026-02-11T17:59:27",
+  "is_actual_tested": false,
+  "template_generated": true,
+  "test_status": "FAILED",
+  "test_error": "Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "post_text": "string",
+      "image_description": "string",
+      "tone_used": "string",
+      "character_count": "number",
+      "suggested_hashtags": ["string"]
+    },
+    "module_outputs": {
+      "artifact_files": ["string"]
+    },
+    "message": "string",
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "post_text": "Excited about how AI is revolutionizing workplace productivity! From automating routine tasks to enabling data-driven decision making, artificial intelligence is transforming how we work. The future of work isn't about replacing humans—it's about augmenting human capabilities and unlocking new possibilities. Let's embrace this transformation together! #AI #WorkplaceTechnology #FutureOfWork",
+      "image_description": "Professional illustration showing diverse professionals collaborating with AI tools, holographic displays, and productivity metrics in a modern office environment",
+      "tone_used": "Inspirational and Professional",
+      "character_count": 287,
+      "suggested_hashtags": [
+        "#AI",
+        "#WorkplaceProductivity",
+        "#DigitalTransformation",
+        "#FutureOfWork",
+        "#TechLeadership",
+        "#Innovation"
+      ]
+    },
+    "module_outputs": {
+      "artifact_files": [
+        "/artifacts/linkedin_post_ai_productivity_image.png"
+      ]
+    },
+    "message": "LinkedIn post generated successfully with accompanying AI image",
+    "metadata": {
+      "agent_name": "LinkedIn Post Creator Agent",
+      "timestamp": "2026-02-11T17:59:27"
+    }
+  },
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "post_text": null,
+      "image_description": null,
+      "tone_used": null,
+      "character_count": 0,
+      "suggested_hashtags": []
+    },
+    "module_outputs": {
+      "artifact_files": []
+    },
+    "message": "Template response - actual agent test failed to return valid JSON",
+    "metadata": {
+      "agent_name": "LinkedIn Post Creator Agent",
+      "timestamp": "2026-02-11T17:59:27"
+    }
+  },
+  "custom_fields": {
+    "post_text": "string",
+    "image_description": "string",
+    "tone_used": "string",
+    "character_count": "number",
+    "suggested_hashtags": "array"
+  }
+}

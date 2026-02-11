@@ -1,0 +1,73 @@
+{
+  "agents": [
+    {
+      "agent_id": "698cbfb353be4f08a4121620",
+      "name": "LinkedIn Post Creator Agent",
+      "type": "single",
+      "description": "Generates engaging LinkedIn post copy tailored to professional audiences and creates a complementary AI-generated image based on the post theme",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      }
+    }
+  ],
+  "workflow": {
+    "pattern": "single_agent",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input (Topic & Tone)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "linkedin_post_creator_agent",
+        "type": "Agent",
+        "label": "LinkedIn Post Creator Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Post & Image Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "linkedin_post_creator_agent"
+      },
+      {
+        "source": "linkedin_post_creator_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "rag_ids": [],
+  "schedules": [],
+  "test_results": {
+    "linkedin_post_creator_agent": {
+      "agent_id": "698cbfb353be4f08a4121620",
+      "agent_name": "LinkedIn Post Creator Agent",
+      "status": "FAILED",
+      "tests_run": 2,
+      "tests_passed": 0,
+      "tests_failed": 2,
+      "error": "Agent response is not valid JSON: Expecting value: line 1 column 1 (char 0)",
+      "test_messages": [
+        "Generate a professional LinkedIn post about AI transforming workplace productivity",
+        "Create a thought leadership post about building high-performing remote teams"
+      ],
+      "response_schema_file": "/app/nextjs-project/response_schemas/linkedin_post_creator_agent_response.json",
+      "template_used": true,
+      "notes": "Agent consistently returns empty/invalid JSON responses. Template response schema was generated as fallback. Issue appears to be with agent backend connectivity or configuration (OpenAI GPT-4.1 provider + Gemini image output).",
+      "timestamp": "2026-02-11T17:59:27"
+    }
+  }
+}
